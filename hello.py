@@ -12,6 +12,17 @@ SYDNEY_SUBURBS = [
     "Glebe",
 ]
 
+CUISINES = [
+    "Thai",
+    "Italian",
+    "Vietnamese",
+    "Japanese",
+    "Lebanese",
+    "Mexican",
+    "Greek",
+    "Korean",
+]
+
 
 def get_greeting():
     hour = datetime.now().hour
@@ -25,8 +36,9 @@ def get_greeting():
 def main():
     greeting = get_greeting()
     suburb = random.choice(SYDNEY_SUBURBS)
+    cuisine = random.choice(CUISINES)
     print(f"{greeting}, Calista!")
-    print(f"Today's restaurant pick: somewhere in {suburb}!")
+    print(f"Today's restaurant pick: {cuisine} food somewhere in {suburb}!")
 
 
 if __name__ == "__main__":
